@@ -1,0 +1,12 @@
+# Phase 1 (data + SQL) dependencies
+pandas>=2.0
+requests>=2.31
+
+# Phase 2 (backend API) dependencies
+fastapi>=0.110
+uvicorn[standard]>=0.29
+numpy>=1.26
+
+# Phase 3 (ML model) dependencies
+torch>=2.2
+matplotlib>=3.8

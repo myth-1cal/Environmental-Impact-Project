@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data cache (re-downloaded by load_data.py)
+data/
+
+# Generated artifacts — regenerate with the scripts
+co2.db
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings (not part of the app)
+.claude/
+
+# Personal notes (kept local, not published)
+INTERVIEW_NOTES.md
